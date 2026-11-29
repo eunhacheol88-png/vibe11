@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>4차시 프롬프트 받는 법 (강사용) | 코치 채팅과 제작 채팅</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+<style>*{box-sizing:border-box}body{margin:0;background:#f7f5f0;color:#252a30;font-family:Pretendard,"Noto Sans KR","Malgun Gothic",sans-serif;line-height:1.65}button,input,select,textarea{font:inherit}.top{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid #e6e2da;padding:12px max(20px,calc((100vw - 1180px)/2));display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{font-weight:850;font-size:18px;color:#283e47}.muted{color:#68757c}.wrap{max-width:1180px;margin:auto;padding:24px 20px 60px}.hero{background:#263f48;color:white;border-radius:22px;padding:30px 34px;margin-bottom:22px}.hero h1{margin:4px 0 8px;font-size:clamp(24px,3vw,35px)}.hero p{margin:0;color:#e1e8e8}.layout{display:grid;grid-template-columns:235px minmax(0,1fr);gap:22px}.side{background:white;border:1px solid #e8e4dc;border-radius:16px;padding:14px;align-self:start;position:sticky;top:72px}.navbtn{display:block;width:100%;text-align:left;background:transparent;border:0;border-radius:10px;padding:11px 12px;cursor:pointer;color:#41525b}.navbtn.active{background:#e8f1ee;color:#175e56;font-weight:750}.content{min-width:0}.panel{display:none}.panel.active{display:block}.card{background:#fff;border:1px solid #e8e4dc;border-radius:18px;padding:25px;margin-bottom:18px;box-shadow:0 2px 9px #1a262509}.card h2{margin:0 0 8px;font-size:24px}.card h3{font-size:19px;margin:18px 0 7px}.eyebrow{font-size:12px;letter-spacing:.08em;font-weight:800;color:#287b71}.actions{display:flex;flex-wrap:wrap;gap:9px;margin:14px 0}.btn{border:1px solid #d4dcd9;border-radius:10px;padding:10px 15px;background:#fff;color:#25414a;cursor:pointer;font-weight:700}.btn.primary{background:#276e65;color:white;border-color:#276e65}.btn:hover{filter:brightness(.96)}.prompt{white-space:pre-wrap;overflow-wrap:anywhere;background:#f4f7f5;border:1px solid #dfeae5;border-radius:12px;padding:19px;font-size:14px;max-height:440px;overflow:auto}.callout{background:#f1f7f4;border-left:4px solid #4b9b87;padding:14px 18px;border-radius:9px;margin:14px 0}.warning{background:#fff7e9;border-left-color:#c38b38}.checkline{display:flex;align-items:center;gap:9px;padding:8px 0;border-bottom:1px solid #eee}.checkline input{width:19px;height:19px;accent-color:#276e65}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.mini{border:1px solid #e2e8e4;border-radius:12px;padding:15px;background:#fcfdfc}.mini strong{display:block;color:#245f59}.note{background:#fff8e9;border:1px solid #eed9a9;padding:17px;border-radius:12px;margin-top:18px}.stepnum{display:inline-block;background:#e5f1ed;border-radius:20px;padding:3px 10px;color:#1d655d;font-size:12px;font-weight:800}.footer{margin-top:22px;color:#7a8588;font-size:12px}.choice{width:100%;padding:10px;background:#fff;border:1px solid #dbe4e0;border-radius:10px}.field{margin:12px 0}.field label{display:block;font-weight:750;margin-bottom:5px}.field textarea{width:100%;border:1px solid #dbe4e0;border-radius:10px;padding:10px;min-height:60px}.hidden{display:none!important}@media(max-width:800px){.layout{grid-template-columns:1fr}.side{position:static;display:flex;overflow:auto;gap:5px}.navbtn{min-width:145px;font-size:13px}.wrap{padding:12px}.hero{padding:22px}.card{padding:18px}.grid{grid-template-columns:1fr}.top{padding:10px 15px}}@media print{.top,.side,.actions{display:none!important}.layout{display:block}.panel{display:block!important;break-before:page}.prompt{max-height:none}.card{box-shadow:none}}
+.solo{max-width:880px;margin:0 auto;padding:24px 16px 60px}
+.big{font-size:20px;line-height:1.7}
+.flow4{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0}@media(max-width:760px){.flow4{grid-template-columns:1fr 1fr}}
+.flow4 div{background:#fff;border:1px solid #d9e3e0;border-radius:12px;padding:12px;text-align:center;font-size:15px}.flow4 b{display:block;font-size:26px}
+.chat2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0}@media(max-width:760px){.chat2{grid-template-columns:1fr}}
+.chat2 div{border-radius:12px;padding:14px 16px;background:#fff;border:2px solid #d9e3e0}.chat2 .b{border-color:#e0a24a}.chat2 .a{border-color:#2f7d6d}.chat2 div>b{display:block;font-size:17px;margin-bottom:4px}
+.stepcard{border:1px solid #d9e3e0;border-radius:16px;padding:16px 18px;margin:18px 0;background:#fff}
+.sh{display:flex;align-items:center;gap:10px;margin-bottom:10px;font-size:18px}.num{background:#245f59;color:#fff;border-radius:999px;padding:2px 12px;font-size:14px;font-weight:700}
+.lane{border-radius:12px;padding:10px 14px;background:#fbfcfb}.lab{font-weight:800;font-size:14px;margin-bottom:6px}.lab.b{color:#9a5b00}.lab.a{color:#245f59}
+textarea.say{width:100%;box-sizing:border-box;border:2px solid #f0dcb0;background:#fffaf0;border-radius:10px;padding:10px 12px;font:inherit;font-size:15px;resize:vertical}
+.arrow{text-align:center;color:#9a5b00;font-weight:700;margin:8px 0;font-size:14px}
+.tip{font-size:14px;color:#8a5a12;margin:6px 0 0}.muted{font-size:14px;color:#68757c;margin:0 0 6px}
+details summary{cursor:pointer;font-weight:700;color:#245f59;font-size:14px}
+.inote{background:#fff3e0;border:2px dashed #e0a24a;border-radius:12px;padding:12px 16px;margin:12px 0 0}.inote b{color:#9a5b00}
+.reveal{background:#253f46;color:#fff;border-radius:18px;padding:26px 24px;margin-bottom:18px}.reveal h1{margin:6px 0 8px;font-size:30px}.reveal p{margin:0;opacity:.9;font-size:17px;line-height:1.6}
+</style></head>
+<body><main class="solo">
+<div class="reveal"><div style="font-size:13px;opacity:.75">VIBE CODING WORKSHOP LESSON 04 INSTRUCTOR</div>
+<h1>사실 오늘 긴 프롬프트들,<br>이렇게 받았어요</h1>
+<p>오늘 교안의 긴 프롬프트는 처음부터 손으로 쓴 게 아니에요. 하고 싶은 걸 <b>몇 줄로 말하고</b>, 프롬프트는 <b>코치 채팅에게 받아서</b> 제작 채팅에 붙여넣었어요. 다음부터는 여러분도 이렇게 만들어요.</p></div>
+<div class="inote"><b>🎓 강사 메모</b><br>수업 마지막에 &quot;사실 오늘 긴 프롬프트들, 이렇게 받았어요&quot;로 공개하는 자료예요. 공개 전에 한 단계(예: 4-2)만 코치 채팅으로 직접 시연하면 효과가 커요. 코치 결과가 교안 예시와 달라도 괜찮다고 꼭 말해 주세요. 리허설 예시는 여러 번 오류를 겪으며 다듬은 결과라 더 길어요.</div>
+<div class="card">
+<h2>채팅을 두 개로 나눠요</h2>
+<div class="chat2"><div class="b"><b>🅱 코치 채팅</b>프롬프트를 받는 곳. Gemini 새 채팅(Canvas 끄기)이나 ChatGPT, Claude 같은 다른 AI. 내 말을 제작 프롬프트로 바꿔 줘요.</div>
+<div class="a"><b>🅰 제작 채팅</b>앱을 만드는 곳. Gemini 새 채팅에서 Canvas 켜기. 코치가 준 프롬프트만 붙여넣어요.</div></div>
+<div class="flow4"><div><b>①</b>코치 채팅에<br>코치 설정 (한 번)</div><div><b>②</b>내 말<br>몇 줄 보내기</div><div><b>③</b>받은 프롬프트를<br>제작 채팅에</div><div><b>④</b>직접 눌러 보고<br>결과 알리기</div></div>
+<p>나눠 쓰면 제작 채팅이 짧게 유지되고 무료 한도도 덜 써요. 코치는 다른 AI를 써도 돼요.</p>
+</div>
+
+<div class="card">
+<h2>① 코치 설정 (코치 채팅 첫 메시지, 한 번만)</h2>
+<p>앱 상황, 오늘 쓰는 API, 프롬프트 규칙을 코치에게 미리 알려 줘요. 이걸 보내 두면 다음부터는 내 말 몇 줄만 보내면 돼요.</p>
+<div class="actions"><button class="btn primary" onclick="copyText('q-coach')">📋 코치 설정 복사</button></div><div class="prompt" id="q-coach">당신은 제미나이 캔버스로 &#x27;우리 모임 운영 서비스&#x27;를 고치는 초보자의 코치입니다.
+코드는 만들지 말고, 제가 생활어로 말하면 제작 채팅(Canvas)에 붙여넣을 프롬프트로 바꿔 주세요.
+
+앱 상황
+- 메뉴 4개: 성향 테스트, 모임 소개, 회비 정산, 외출 지수
+- 일정은 공용 저장소에 실시간 저장 (날짜, 시간, 장소, 활동, 회비, 참여자, 정산)
+- 오늘 쓰는 API (모두 키 없음)
+  위치 검색: OpenStreetMap Nominatim (1초에 한 번 규칙)
+  날씨, 대기질: Open-Meteo
+
+프롬프트를 쓸 때 지켜 주세요
+1. 형식: 고쳐도 되는 곳 / 할 일(번호) / 바꾸면 안 되는 것 / 작업 방식
+2. API를 쓰면 요청 주소 전체, 쓸 값 이름과 단위, 불러오는 중과 실패했을 때 문구를 넣기
+3. 한 번에 기능 하나만, 짧게
+4. 받은 값을 공용 저장소에 저장할지 안 할지 꼭 적기
+5. 작업 방식에 &#x27;처음부터 다시 만들지 말고 기존 코드를 생략하지 말 것&#x27;, &#x27;새로 쓰는 이름은 먼저 만들기&#x27;, &#x27;Canvas 미리보기로 바로 실행&#x27;을 넣기
+6. 내 말에서 빠진 게 있으면 마음대로 채우지 말고 질문 2개 이내로 먼저 물어보기
+
+이해했으면 &#x27;준비됐어요&#x27;라고만 답해 주세요.</div>
+<div class="inote"><b>🎓 강사 메모</b><br>코치 채팅은 한도를 아끼려고 다른 AI(ChatGPT, Claude)를 써도 돼요. 같은 코치 채팅을 계속 쓰면 앞 단계 내용을 기억해서 다음 프롬프트가 더 잘 맞아요.</div>
+</div>
+
+<div class="card">
+<h2>②③ 단계마다: 내 말 → 받은 프롬프트</h2>
+<p>노란 칸의 내 말은 예시예요. 내 말투로 고쳐서 보내도 돼요. 코치가 질문하면 답해 주세요. 받은 프롬프트가 예시와 조금 달라도 괜찮아요.</p>
+<div class="stepcard"><div class="sh"><span class="num">1-1</span><b>외출 지수 화면에 지금 날씨</b></div>
+<div class="lane"><div class="lab b">🅱 코치 채팅에 보낼 내 말</div><div class="actions"><button class="btn primary" onclick="copyTa('say-s11')">📋 복사</button></div><textarea class="say" id="say-s11" rows="3">외출 지수 메뉴에서 동네 이름을 쓰면 위치 후보가 나오고, 하나 고르면 지금 날씨(기온, 날씨, 비, 바람)를 카드로 보여 줘. 보낸 요청 주소랑 받은 답 원본도 보여 줘. 저장은 하지 마.</textarea><p class="tip">💡 코치가 &quot;화면 위 표시도 바꿀까요?&quot;처럼 물어보면 답해 주세요.</p></div>
+<div class="arrow">↓ 코치가 제작 프롬프트를 줘요 ↓</div>
+<div class="lane"><div class="lab a">🅰 제작 채팅에 붙여넣기</div><p class="muted">받은 프롬프트를 그대로 붙여넣어요. 아래는 강사가 이렇게 받아서 리허설로 다듬은 예시예요.</p>
+<details><summary>받은 프롬프트 예시 보기 (오늘 교안에 있던 그 프롬프트)</summary><div class="actions"><button class="btn primary" onclick="copyText('q-ex-s11')">📋 예시 복사</button></div><div class="prompt" id="q-ex-s11">&#x27;외출 지수&#x27; 메뉴에 날씨 API를 처음 연결해 보려고 합니다. 수업 연습용입니다.
+필요한 부분만 고치고, 나머지 코드는 한 줄도 바꾸지 마세요.
+
+고쳐도 되는 곳
+- &#x27;외출 지수&#x27; 메뉴 화면 안쪽
+- 화면 맨 위 &#x27;3차시 진행 중&#x27; 표시 (글자만 &#x27;4차시 진행 중&#x27;으로)
+
+할 일
+1. 외출 지수 화면에 &#x27;지역 이름&#x27; 입력칸과 &#x27;위치 찾기&#x27; 버튼을 넣어 주세요. 입력칸 안내 글: 예) 화성시, 동탄역, 강남구
+2. 위치 찾기를 누르면 OpenStreetMap 검색 API(키 필요 없음)로 찾아 주세요. 입력한 글자는 주소에 넣을 때 한글과 띄어쓰기가 깨지지 않게 바꿔서 넣어 주세요
+   주소: https://nominatim.openstreetmap.org/search?q=입력한글자&amp;format=json&amp;countrycodes=kr&amp;limit=15&amp;accept-language=ko
+3. 후보는 목록으로 보여 주세요. display_name을 쉼표로 나눠 첫 부분은 굵게, 그 뒤는 작게 보여 주고, 작은 글씨에서 &#x27;대한민국&#x27;과 숫자로만 된 우편번호는 빼 주세요. 후보 이름은 일반 글자로 표시해 주세요
+4. 후보가 없으면 &#x27;찾지 못했어요. 동네, 역, 시 이름으로 다시 써 보세요 (예: 동탄역, 화성시)&#x27;라고 알려 주세요
+5. 후보를 누르면 그 lat, lon(위도, 경도)으로 Open-Meteo 날씨 API(키 필요 없음)에서 지금 날씨를 불러와 카드로 보여 주세요
+   주소: https://api.open-meteo.com/v1/forecast?latitude=위도&amp;longitude=경도&amp;current=temperature_2m,precipitation,wind_speed_10m,weather_code&amp;timezone=Asia/Seoul
+   카드 내용: 지역 이름, 기온(℃), 날씨(맑음, 흐림, 비, 눈 등 한글로), 강수량(mm), 바람(m/s, 받은 km/h 값을 3.6으로 나눠 소수 한 자리)
+6. 불러오는 동안 &#x27;날씨를 불러오는 중...&#x27;을 보여 주고, 실패하면 &#x27;날씨를 불러오지 못했어요&#x27;와 실패 이유를 한 줄로 보여 주세요
+7. 카드 아래에 작은 글씨로 &#x27;보낸 요청 주소&#x27;(위치 검색 주소와 날씨 주소)를 보여 주고, &#x27;받은 답 원본 보기&#x27; 버튼을 누르면 날씨 API가 보내 준 JSON을 그대로 펼쳐 보여 주세요
+8. 이번 단계는 화면에만 보여 주고, 공용 저장소에는 아무것도 저장하지 마세요
+
+바꾸면 안 되는 것
+- 메뉴 4개, 성향 테스트, 모임 소개, 일정 카드, 참여 신청, 회비 정산, 정산 상태, 권한, 총무 모드, 실시간 저장
+
+작업 방식
+- 처음부터 다시 만들지 말고, 기존 코드를 생략하거나 잘라 내지 마세요
+- 새로 쓰는 이름(변수)은 쓰기 전에 반드시 먼저 만들어 두세요
+- 고친 뒤 어느 부분을 바꿨는지 3줄 이내로 알려 주세요
+
+Canvas 미리보기로 바로 실행되게 보여 주세요.</div></details></div>
+</div><div class="stepcard"><div class="sh"><span class="num">1-2</span><b>위치 검색 보강</b></div>
+<div class="lane"><div class="lab b">🅱 코치 채팅에 보낼 내 말</div><div class="actions"><button class="btn primary" onclick="copyTa('say-s12')">📋 복사</button></div><textarea class="say" id="say-s12" rows="3">&#x27;용산&#x27;처럼 짧게 써도 서울 용산구, 용산역이 나오게 해 줘. 1초에 한 번 규칙 지키고, 느리거나 실패하면 안내랑 보조 검색. 다음 단계에서도 쓰게 위치 찾기는 함수 하나로.</textarea></div>
+<div class="arrow">↓ 코치가 제작 프롬프트를 줘요 ↓</div>
+<div class="lane"><div class="lab a">🅰 제작 채팅에 붙여넣기</div><p class="muted">받은 프롬프트를 그대로 붙여넣어요. 아래는 강사가 이렇게 받아서 리허설로 다듬은 예시예요.</p>
+<details><summary>받은 프롬프트 예시 보기 (오늘 교안에 있던 그 프롬프트)</summary><div class="actions"><button class="btn primary" onclick="copyText('q-ex-s12')">📋 예시 복사</button></div><div class="prompt" id="q-ex-s12">위치 찾기를 더 잘 찾고, 무료 검색 API의 사용 규칙을 지키게 고치려고 합니다.
+필요한 부분만 고치고, 나머지 코드는 한 줄도 바꾸지 마세요.
+
+고쳐도 되는 곳
+- 외출 지수 화면의 위치 찾기 함수와 후보 목록 표시 부분만
+
+할 일
+1. 위치 찾기는 함수 하나로 만들어 주세요. 다음 단계의 일정 등록 폼에서도 이 함수를 그대로 같이 쓸 거예요
+2. 입력한 글자가 시, 군, 구, 동, 읍, 면, 역, 로, 길로 끝나지 않으면 아래 순서로 함께 찾아 주세요
+   ① 입력+구 (예: 용산구)  ② 입력+역 (예: 용산역)  ③ 입력 그대로 (예: 용산)
+   끝나는 글자가 있으면 입력 그대로만 찾아 주세요
+3. 요청은 한꺼번에 보내지 말고 하나씩, 앞 요청과 1초 이상 간격을 두고 보내 주세요 (무료 검색 API 사용 규칙). 받은 후보는 다 기다리지 말고 받는 대로 목록에 이어 붙여 주세요
+4. 이름과 주소(작은 글씨)가 같은 후보는 하나만 남기고, 목록 위에 &#x27;후보 ○개&#x27;를 보여 주세요
+5. 후보 목록은 최대 높이를 정해 그 안에서 스크롤되게 하고, 맨 아래에 작은 글씨로 &#x27;원하는 곳이 없나요? 용산구, 용산역처럼 구나 역 이름을 붙여 다시 찾아보세요&#x27;를 보여 주세요
+6. 찾는 동안 &#x27;위치를 찾는 중...&#x27;을 보여 주고 위치 찾기 버튼은 누를 수 없게 해 주세요
+7. 요청이 10초 안에 끝나지 않으면 멈추고 &#x27;응답이 늦어요. 잠시 후 다시 시도해 주세요&#x27;를 보여 주세요. 버튼은 원래대로 돌려 주세요
+8. OpenStreetMap 검색이 실패하면 Open-Meteo 지역 검색으로 한 번 더 찾아 주세요
+   주소: https://geocoding-api.open-meteo.com/v1/search?name=입력한글자&amp;count=10&amp;language=ko&amp;countryCode=KR&amp;format=json
+   이때 목록 위에 &#x27;지금은 보조 검색으로 찾았어요. 시, 군, 구 이름이 잘 찾아져요&#x27;를 작게 보여 주세요
+
+바꾸면 안 되는 것
+- 날씨 카드, 보낸 요청 주소, 받은 답 원본 보기
+- 메뉴 4개, 성향 테스트, 모임 소개, 일정 카드, 참여 신청, 회비 정산, 정산 상태, 권한, 총무 모드, 실시간 저장
+
+작업 방식
+- 처음부터 다시 만들지 말고, 기존 코드를 생략하거나 잘라 내지 마세요
+- 새로 쓰는 이름(변수)은 쓰기 전에 반드시 먼저 만들어 두세요
+- 고친 뒤 어느 부분을 바꿨는지 3줄 이내로 알려 주세요
+
+Canvas 미리보기로 바로 실행되게 보여 주세요.</div></details></div>
+</div><div class="stepcard"><div class="sh"><span class="num">2</span><b>일정에 장소 위치 저장</b></div>
+<div class="lane"><div class="lab b">🅱 코치 채팅에 보낼 내 말</div><div class="actions"><button class="btn primary" onclick="copyTa('say-s2')">📋 복사</button></div><textarea class="say" id="say-s2" rows="3">일정 등록, 수정할 때 장소 옆에서 위치를 찾아 고르면 위도, 경도도 같이 저장해 줘. 안 골라도 저장되고, 카드엔 📍 표시.</textarea></div>
+<div class="arrow">↓ 코치가 제작 프롬프트를 줘요 ↓</div>
+<div class="lane"><div class="lab a">🅰 제작 채팅에 붙여넣기</div><p class="muted">받은 프롬프트를 그대로 붙여넣어요. 아래는 강사가 이렇게 받아서 리허설로 다듬은 예시예요.</p>
+<details><summary>받은 프롬프트 예시 보기 (오늘 교안에 있던 그 프롬프트)</summary><div class="actions"><button class="btn primary" onclick="copyText('q-ex-s2')">📋 예시 복사</button></div><div class="prompt" id="q-ex-s2">일정을 등록할 때 장소의 위치(위도, 경도)도 함께 저장하려고 합니다. 다음 단계에서 일정 날짜의 날씨를 보여 주기 위해서입니다. 수업 연습용입니다.
+필요한 부분만 고치고, 나머지 코드는 한 줄도 바꾸지 마세요.
+
+고쳐도 되는 곳
+- 모임 소개의 일정 등록 폼과 일정 수정 폼의 &#x27;장소&#x27; 칸 주변
+- 일정을 저장하는 코드 (저장 항목만 추가)
+- 일정 카드의 장소 표시 줄
+
+할 일
+1. 일정 등록 폼의 &#x27;장소&#x27; 칸 오른쪽에 &#x27;위치 찾기&#x27; 버튼을 넣어 주세요. 장소 칸에 쓴 글자로, 외출 지수 화면에서 만든 위치 찾기 함수를 그대로 써서 후보를 찾아 주세요
+2. 후보를 누르면 그 위치를 고른 것으로 하고, 장소 칸 아래에 &#x27;📍 위치 선택됨: 후보 이름 (시, 도)&#x27;를 보여 주세요. &#x27;다시 고르기&#x27;도 할 수 있게 해 주세요
+3. 장소 칸에 쓴 글자(location)는 그대로 저장하고, 고른 위치를 새 항목으로 함께 저장해 주세요
+   placeName: 고른 후보 이름, placeLat: 위도(숫자), placeLon: 경도(숫자)
+4. 위치 고르기는 선택이에요. 고르지 않아도 지금처럼 일정이 저장되어야 해요
+5. 일정 수정 폼에서도 같은 방식으로 위치를 고르거나 바꿀 수 있게 해 주세요. 저장된 위치가 있으면 수정 폼을 열 때 &#x27;📍 위치 선택됨&#x27;으로 보여 주세요
+6. 일정 카드의 장소 옆에 위치가 저장된 일정은 작은 &#x27;📍&#x27; 표시를, 없는 일정은 작은 회색 &#x27;위치 없음&#x27; 표시를 보여 주세요
+7. 기존에 저장된 일정(위치 항목이 없는 일정)도 오류 없이 그대로 보여야 해요
+
+바꾸면 안 되는 것
+- 메뉴 4개의 순서, 위치, 디자인
+- 일정 카드와 모임 소개 화면의 배치와 디자인 (표시 하나 추가만)
+- 참여 신청, 회비 정산, 정산 상태, 권한, 총무 모드, 실시간 저장
+- 외출 지수 화면과 위치 찾기 함수
+
+작업 방식
+- 처음부터 다시 만들지 말고, 기존 코드를 생략하거나 잘라 내지 마세요
+- 새로 쓰는 이름(변수)은 쓰기 전에 반드시 먼저 만들어 두세요
+- 일정 저장은 지금 쓰는 공용 저장소 저장 방식을 그대로 쓰고 항목만 더해 주세요
+- 고친 뒤 어느 부분을 바꿨는지 3줄 이내로 알려 주세요
+
+Canvas 미리보기로 바로 실행되게 보여 주세요.</div></details></div>
+</div><div class="stepcard"><div class="sh"><span class="num">3</span><b>일정 카드에 그날 날씨</b></div>
+<div class="lane"><div class="lab b">🅱 코치 채팅에 보낼 내 말</div><div class="actions"><button class="btn primary" onclick="copyTa('say-s3')">📋 복사</button></div><textarea class="say" id="say-s3" rows="3">위치 있는 일정 카드에 모임 날 날씨 한 줄. 지난 일정, 14일 넘게 남은 일정, 위치 없는 일정은 안내만. 한 번 받은 건 기억해 두고, 실패하면 이유랑 다시 시도 버튼.</textarea></div>
+<div class="arrow">↓ 코치가 제작 프롬프트를 줘요 ↓</div>
+<div class="lane"><div class="lab a">🅰 제작 채팅에 붙여넣기</div><p class="muted">받은 프롬프트를 그대로 붙여넣어요. 아래는 강사가 이렇게 받아서 리허설로 다듬은 예시예요.</p>
+<details><summary>받은 프롬프트 예시 보기 (오늘 교안에 있던 그 프롬프트)</summary><div class="actions"><button class="btn primary" onclick="copyText('q-ex-s3')">📋 예시 복사</button></div><div class="prompt" id="q-ex-s3">위치가 저장된 일정 카드에 &#x27;모임 날의 날씨 예보&#x27;를 보여 주려고 합니다. 수업 연습용입니다.
+필요한 부분만 고치고, 나머지 코드는 한 줄도 바꾸지 마세요.
+
+고쳐도 되는 곳
+- 일정 카드 안, 장소와 1인당 예상 회비 줄 바로 아래에 날씨 줄 하나 추가
+- 날씨를 불러오는 새 함수
+
+할 일
+1. 위치(placeLat, placeLon)가 있는 일정은 Open-Meteo로 모임 날짜의 하루 예보를 불러와 주세요
+   주소: https://api.open-meteo.com/v1/forecast?latitude=위도&amp;longitude=경도&amp;daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,wind_speed_10m_max&amp;timezone=Asia/Seoul&amp;start_date=모임날짜&amp;end_date=모임날짜
+2. 카드에 보여 주세요. 길면 잘리지 말고 두 줄로 보여 주세요
+   예) 🌧️ 그날 날씨: 비 | 최저 2℃ 최고 9℃ | 비 올 확률 80% | 바람 최대 3.1 m/s
+   날씨는 한글로, 아이콘은 weather_code에 맞게 (맑음 ☀️, 흐림 ☁️, 비 🌧️, 눈 ❄️, 뇌우 ⛈️), 바람은 km/h 값을 3.6으로 나눠 소수 한 자리로 보여 주세요
+3. 이런 경우는 API를 부르지 말고 글자만 보여 주세요
+   - 위치가 없는 일정: &#x27;📍 위치를 고르면 날씨가 보여요&#x27;
+   - 오늘보다 지난 일정: &#x27;지난 일정이에요&#x27;
+   - 오늘부터 14일보다 더 남은 일정: &#x27;날씨 예보는 모임 14일 전부터 볼 수 있어요&#x27;
+4. 불러오는 동안 &#x27;날씨 불러오는 중...&#x27;을 보여 주세요. 요청이 10초 안에 끝나지 않으면 멈춰 주세요
+5. 실패하면 &#x27;날씨를 불러오지 못했어요&#x27;를 보여 주고, API가 보낸 답에 reason이 있으면 아래에 작은 글씨로 &#x27;이유: &#x27; 뒤에 그대로 보여 주세요. 실패한 일정은 화면이 다시 그려져도 자동으로 다시 부르지 말고, 옆에 작은 &#x27;다시 시도&#x27; 버튼을 두어 누를 때만 다시 불러 주세요
+6. 성공한 날씨는 위치와 날짜별로 기억해 두고 다시 부르지 마세요. 실시간 저장으로 화면이 다시 그려질 때마다 API를 또 부르면 안 돼요
+7. 날씨는 공용 저장소에 저장하지 마세요. 화면에서만 보여 줘요
+
+바꾸면 안 되는 것
+- 메뉴 4개의 순서, 위치, 디자인
+- 일정 카드의 다른 내용과 배치 (날씨 줄 하나 추가만)
+- 참여 신청, 회비 정산, 정산 상태, 권한, 총무 모드, 실시간 저장
+- 외출 지수 화면, 위치 찾기와 위치 저장
+
+작업 방식
+- 처음부터 다시 만들지 말고, 기존 코드를 생략하거나 잘라 내지 마세요
+- 새로 쓰는 이름(변수)은 쓰기 전에 반드시 먼저 만들어 두세요
+- 고친 뒤 어느 부분을 바꿨는지 3줄 이내로 알려 주세요
+
+Canvas 미리보기로 바로 실행되게 보여 주세요.</div></details></div>
+</div><div class="stepcard"><div class="sh"><span class="num">4-1</span><b>외출 지수 점수와 배지</b></div>
+<div class="lane"><div class="lab b">🅱 코치 채팅에 보낼 내 말</div><div class="actions"><button class="btn primary" onclick="copyTa('say-s41')">📋 복사</button></div><textarea class="say" id="say-s41" rows="9">그날 날씨로 외출 지수 점수, 배지, 감점 이유를 보여 줘. 계산은 반올림 전 숫자로. 규칙은 아래대로.
+비 올 확률: 70% 이상 -40 / 40% 이상 70% 미만 -20 / 20% 이상 40% 미만 -10
+추위: 최저 -5℃ 미만 -25 / -5℃ 이상 0℃ 미만 -15
+더위: 최고 33℃ 이상 -25 / 30℃ 이상 33℃ 미만 -10
+바람: 9m/s 이상 -20 / 6m/s 이상 9m/s 미만 -10
+눈: -20 / 0점보다 낮으면 0점
+배지: 80점 이상 좋음, 50~79 보통, 49 이하 주의</textarea><p class="tip">💡 규칙처럼 정확해야 하는 숫자는 내 말에 그대로 붙여넣어요. 코치가 마음대로 정하지 않게요.</p></div>
+<div class="arrow">↓ 코치가 제작 프롬프트를 줘요 ↓</div>
+<div class="lane"><div class="lab a">🅰 제작 채팅에 붙여넣기</div><p class="muted">받은 프롬프트를 그대로 붙여넣어요. 아래는 강사가 이렇게 받아서 리허설로 다듬은 예시예요.</p>
+<details><summary>받은 프롬프트 예시 보기 (오늘 교안에 있던 그 프롬프트)</summary><div class="actions"><button class="btn primary" onclick="copyText('q-ex-s41')">📋 예시 복사</button></div><div class="prompt" id="q-ex-s41">일정 카드의 날씨 줄 아래에 &#x27;외출 지수&#x27; 점수와 배지를 보여 주려고 합니다. 수업 연습용입니다.
+필요한 부분만 고치고, 나머지 코드는 한 줄도 바꾸지 마세요.
+
+고쳐도 되는 곳
+- 일정 카드의 날씨 줄 바로 아래
+- 외출 지수를 계산하는 새 함수 하나 (이름: calcOutingScore)
+
+할 일
+1. 3단계에서 불러온 날씨 값으로 외출 지수를 계산해 주세요. API를 다시 부르지 마세요
+2. 계산에는 API가 준 원래 숫자(반올림 전)를 써 주세요. 날씨 줄의 기온과 바람은 지금처럼 반올림해서 보여 줘요
+3. 계산 규칙 (100점에서 시작해 빼기, 0점보다 낮으면 0점)
+   - 비 올 확률: 70% 이상 -40 / 40% 이상 70% 미만 -20 / 20% 이상 40% 미만 -10
+   - 추위: 최저기온 -5℃ 미만 -25 / -5℃ 이상 0℃ 미만 -15
+   - 더위: 최고기온 33℃ 이상 -25 / 30℃ 이상 33℃ 미만 -10
+   - 바람(m/s): 9 이상 -20 / 6 이상 9 미만 -10
+   - 눈 (weather_code 71~77, 85, 86): -20
+4. 배지: 80점 이상 🟢 좋음 &#x27;외출하기 좋아요&#x27; / 50~79점 🟡 보통 &#x27;준비하고 나가요&#x27; / 49점 이하 🔴 주의 &#x27;실내 장소도 생각해 봐요&#x27;
+5. 배지 옆에 점수를, 아래에 작은 글씨로 감점 이유를 보여 주세요. 감점 이유에는 판단에 쓴 원래 숫자를 소수 한 자리로 보여 주세요
+   예) 감점: 비 올 확률 100% -40, 최저 -3.4℃ -15
+   감점이 없으면 &#x27;감점 없음&#x27;
+6. 비 올 확률 값이 없으면 0%로 치지 말고, 비 감점은 빼고 감점 이유에 &#x27;비 올 확률 정보 없음&#x27;을 보여 주세요
+7. 날씨가 없는 일정(위치 없음, 지난 일정, 14일보다 더 남음, 실패)은 외출 지수를 보여 주지 마세요
+8. 점수는 공용 저장소에 저장하지 마세요
+
+바꾸면 안 되는 것
+- 메뉴 4개, 일정 카드의 다른 내용과 배치
+- 날씨 불러오기와 기억해 두기, 위치 찾기와 위치 저장
+- 참여 신청, 회비 정산, 정산 상태, 권한, 총무 모드, 실시간 저장
+
+작업 방식
+- 처음부터 다시 만들지 말고, 기존 코드를 생략하거나 잘라 내지 마세요
+- 새로 쓰는 이름(변수)은 쓰기 전에 반드시 먼저 만들어 두세요
+- 고친 뒤 어느 부분을 바꿨는지 3줄 이내로 알려 주세요
+
+Canvas 미리보기로 바로 실행되게 보여 주세요.</div></details></div>
+<div class="inote"><b>🎓 강사 메모</b><br>숫자 규칙을 내 말에 붙이지 않으면 코치가 그럴듯한 규칙을 지어내요. 그러면 정답표와 맞지 않아요. 이 장면이 &quot;정확해야 하는 건 내가 정한다&quot;를 보여 주기 좋아요.</div></div><div class="stepcard"><div class="sh"><span class="num">4-2</span><b>계산 연습 칸</b></div>
+<div class="lane"><div class="lab b">🅱 코치 채팅에 보낼 내 말</div><div class="actions"><button class="btn primary" onclick="copyTa('say-s42')">📋 복사</button></div><textarea class="say" id="say-s42" rows="3">외출 지수 계산 연습 칸을 만들어 줘. 값을 넣고 계산하기를 누르면 카드와 같은 함수로 계산. 빈 칸이나 최저가 최고보다 높으면 안내.</textarea></div>
+<div class="arrow">↓ 코치가 제작 프롬프트를 줘요 ↓</div>
+<div class="lane"><div class="lab a">🅰 제작 채팅에 붙여넣기</div><p class="muted">받은 프롬프트를 그대로 붙여넣어요. 아래는 강사가 이렇게 받아서 리허설로 다듬은 예시예요.</p>
+<details><summary>받은 프롬프트 예시 보기 (오늘 교안에 있던 그 프롬프트)</summary><div class="actions"><button class="btn primary" onclick="copyText('q-ex-s42')">📋 예시 복사</button></div><div class="prompt" id="q-ex-s42">외출 지수 계산이 맞는지 직접 확인하는 연습 칸을 만들어 주세요. 수업 연습용입니다.
+필요한 부분만 고치고, 나머지 코드는 한 줄도 바꾸지 마세요.
+
+고쳐도 되는 곳
+- 외출 지수 메뉴 화면 맨 아래에 &#x27;외출 지수 계산 연습&#x27; 영역 하나 추가
+
+할 일
+1. 입력칸: 비 올 확률(%), 최저기온(℃), 최고기온(℃), 바람(m/s), 눈 여부(체크)
+2. &#x27;계산하기&#x27;를 누르면 일정 카드와 똑같은 calcOutingScore 함수로 점수, 배지, 감점 이유를 보여 주세요
+3. 계산 규칙을 새로 만들지 말고 반드시 같은 함수를 쓰세요
+4. 빈 칸이 있으면 0으로 치지 말고 &#x27;빈 칸을 채워 주세요&#x27;를, 최저기온이 최고기온보다 높으면 &#x27;최저기온이 최고기온보다 높아요&#x27;를 보여 주세요
+
+바꾸면 안 되는 것
+- 외출 지수 화면의 위치 찾기와 지금 날씨 카드
+- 메뉴 4개, 일정 카드, 참여 신청, 회비 정산, 권한, 총무 모드, 실시간 저장
+
+작업 방식
+- 처음부터 다시 만들지 말고, 기존 코드를 생략하거나 잘라 내지 마세요
+- 고친 뒤 어느 부분을 바꿨는지 3줄 이내로 알려 주세요
+
+Canvas 미리보기로 바로 실행되게 보여 주세요.</div></details></div>
+</div><div class="stepcard"><div class="sh"><span class="num">미션 1</span><b>미세먼지 표시</b></div>
+<div class="lane"><div class="lab b">🅱 코치 채팅에 보낼 내 말</div><div class="actions"><button class="btn primary" onclick="copyTa('say-air1')">📋 복사</button></div><textarea class="say" id="say-air1" rows="3">일정 카드에 그날 미세먼지랑 초미세먼지를 등급(환경부 기준)과 같이 보여 줘. 4일 이내 일정만, 저장은 하지 마.</textarea></div>
+<div class="arrow">↓ 코치가 제작 프롬프트를 줘요 ↓</div>
+<div class="lane"><div class="lab a">🅰 제작 채팅에 붙여넣기</div><p class="muted">받은 프롬프트를 그대로 붙여넣어요. 아래는 강사가 이렇게 받아서 리허설로 다듬은 예시예요.</p>
+<details><summary>받은 프롬프트 예시 보기 (오늘 교안에 있던 그 프롬프트)</summary><div class="actions"><button class="btn primary" onclick="copyText('q-ex-air1')">📋 예시 복사</button></div><div class="prompt" id="q-ex-air1">일정 카드의 날씨 줄 아래에 그날의 미세먼지를 보여 주려고 합니다. 개별 미션입니다.
+필요한 부분만 고치고, 나머지 코드는 한 줄도 바꾸지 마세요.
+
+고쳐도 되는 곳
+- 일정 카드의 날씨 줄과 외출 지수 사이에 미세먼지 줄 하나 추가
+- 미세먼지를 불러오는 새 함수
+
+할 일
+1. 위치가 있고 오늘부터 4일 이내인 일정만 Open-Meteo 대기질 API(키 필요 없음)로 불러와 주세요
+   주소: https://air-quality-api.open-meteo.com/v1/air-quality?latitude=위도&amp;longitude=경도&amp;hourly=pm10,pm2_5&amp;timezone=Asia/Seoul&amp;start_date=모임날짜&amp;end_date=모임날짜
+2. 받은 시간별 값의 하루 평균을 내서 소수 없이 보여 주세요
+   예) 😷 미세먼지 42 보통 | 초미세먼지 18 보통
+3. 등급 (환경부 기준)
+   - 미세먼지(pm10): 30 이하 좋음 / 31~80 보통 / 81~150 나쁨 / 151 이상 매우 나쁨
+   - 초미세먼지(pm2_5): 15 이하 좋음 / 16~35 보통 / 36~75 나쁨 / 76 이상 매우 나쁨
+4. 4일보다 많이 남은 일정은 API를 부르지 말고 &#x27;미세먼지 예보는 4일 전부터 볼 수 있어요&#x27;를 보여 주세요
+5. 날씨처럼 한 번 불러온 값은 기억해 두고 다시 부르지 마세요. 실패하면 &#x27;미세먼지를 불러오지 못했어요&#x27;
+6. 공용 저장소에는 저장하지 마세요
+
+바꾸면 안 되는 것
+- 날씨 줄, 외출 지수 점수와 계산 규칙, 계산 연습 칸
+- 메뉴 4개, 위치 찾기와 저장, 참여 신청, 회비 정산, 권한, 총무 모드, 실시간 저장
+
+작업 방식
+- 처음부터 다시 만들지 말고, 기존 코드를 생략하거나 잘라 내지 마세요
+- 새로 쓰는 이름(변수)은 쓰기 전에 반드시 먼저 만들어 두세요
+- 고친 뒤 어느 부분을 바꿨는지 3줄 이내로 알려 주세요
+
+Canvas 미리보기로 바로 실행되게 보여 주세요.</div></details></div>
+</div><div class="stepcard"><div class="sh"><span class="num">미션 2</span><b>미세먼지를 외출 지수에</b></div>
+<div class="lane"><div class="lab b">🅱 코치 채팅에 보낼 내 말</div><div class="actions"><button class="btn primary" onclick="copyTa('say-air2')">📋 복사</button></div><textarea class="say" id="say-air2" rows="3">미세먼지가 나쁨이면 -15, 매우 나쁨이면 -30. 계산 연습 칸에도 미세먼지 등급 선택을 넣어 줘.</textarea></div>
+<div class="arrow">↓ 코치가 제작 프롬프트를 줘요 ↓</div>
+<div class="lane"><div class="lab a">🅰 제작 채팅에 붙여넣기</div><p class="muted">받은 프롬프트를 그대로 붙여넣어요. 아래는 강사가 이렇게 받아서 리허설로 다듬은 예시예요.</p>
+<details><summary>받은 프롬프트 예시 보기 (오늘 교안에 있던 그 프롬프트)</summary><div class="actions"><button class="btn primary" onclick="copyText('q-ex-air2')">📋 예시 복사</button></div><div class="prompt" id="q-ex-air2">미세먼지를 외출 지수 계산에 넣어 주세요. 개별 미션입니다.
+필요한 부분만 고치고, 나머지 코드는 한 줄도 바꾸지 마세요.
+
+할 일
+1. calcOutingScore에 미세먼지 감점을 더해 주세요. 미세먼지와 초미세먼지 중 더 나쁜 등급 기준으로 나쁨 -15, 매우 나쁨 -30
+2. 미세먼지 값이 없는 일정은 감점하지 말고 감점 이유에 &#x27;미세먼지 정보 없음&#x27;
+3. 계산 연습 칸에 &#x27;미세먼지 등급&#x27; 선택(좋음, 보통, 나쁨, 매우 나쁨, 정보 없음)을 추가해 같은 함수로 계산해 주세요
+
+바꾸면 안 되는 것
+- 기존 감점 규칙(비, 추위, 더위, 바람, 눈)과 배지 기준
+- 날씨 줄, 미세먼지 줄 모양, 메뉴 4개, 참여 신청, 회비 정산, 권한, 실시간 저장
+
+작업 방식
+- 처음부터 다시 만들지 말고, 기존 코드를 생략하거나 잘라 내지 마세요
+- 고친 뒤 어느 부분을 바꿨는지 3줄 이내로 알려 주세요</div></details></div>
+</div>
+</div>
+
+<div class="card">
+<h2>④ 직접 눌러 보고 결과 알리기</h2>
+<p>제작 채팅에서 실행한 뒤 직접 눌러 보고, 이 양식을 채워 코치 채팅에 보내요. 고칠 점이 있으면 수정 프롬프트를, 잘 됐으면 다음 단계 프롬프트를 줘요.</p>
+<div class="actions"><button class="btn primary" onclick="copyText('q-report')">📋 결과 알리기 양식 복사</button></div><div class="prompt" id="q-report">[ ]단계 실행 결과
+된 것:
+안 된 것이나 이상한 점:
+다음 단계 프롬프트를 주세요.</div>
+<div class="inote"><b>🎓 강사 메모</b><br>제작 채팅에서 오류가 나면 오류 해결 프롬프트를 바로 써도 되고, 코치 채팅에 결과를 알려 수정 프롬프트를 받아도 돼요. 3차시에 쓴 방법과 같아요.</div>
+<div class="callout">정확해야 하는 숫자(점수 규칙, 주소)는 내 말에 직접 적어요. 그리고 AI가 "완료"라고 해도 직접 눌러 보기 전까지는 완료가 아니에요.</div>
+</div>
+</main>
+<div id="toast" style="display:none;position:fixed;bottom:22px;right:22px;background:#253f46;color:white;padding:12px 20px;border-radius:10px;z-index:20"></div>
+<script>
+function toast(m){const t=document.getElementById('toast');t.textContent=m;t.style.display='block';clearTimeout(window._tt);window._tt=setTimeout(()=>t.style.display='none',1600)}
+function cp(t){navigator.clipboard.writeText(t).then(()=>toast('복사 완료')).catch(()=>{const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove();toast('복사 완료')})}
+function copyText(id){cp(document.getElementById(id).textContent)}
+function copyTa(id){cp(document.getElementById(id).value)}
+</script></body></html>

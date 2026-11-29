@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>자기만의 작품 만들기 (강사용) | AI 바이브코딩 5차시</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+<style>*{box-sizing:border-box}body{margin:0;background:#f7f5f0;color:#252a30;font-family:Pretendard,"Noto Sans KR","Malgun Gothic",sans-serif;line-height:1.65}button,input,select,textarea{font:inherit}.top{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid #e6e2da;padding:12px max(20px,calc((100vw - 1180px)/2));display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{font-weight:850;font-size:18px;color:#283e47}.muted{color:#68757c}.wrap{max-width:1180px;margin:auto;padding:24px 20px 60px}.hero{background:#263f48;color:white;border-radius:22px;padding:30px 34px;margin-bottom:22px}.hero h1{margin:4px 0 8px;font-size:clamp(24px,3vw,35px)}.hero p{margin:0;color:#e1e8e8}.layout{display:grid;grid-template-columns:235px minmax(0,1fr);gap:22px}.side{background:white;border:1px solid #e8e4dc;border-radius:16px;padding:14px;align-self:start;position:sticky;top:72px}.navbtn{display:block;width:100%;text-align:left;background:transparent;border:0;border-radius:10px;padding:11px 12px;cursor:pointer;color:#41525b}.navbtn.active{background:#e8f1ee;color:#175e56;font-weight:750}.content{min-width:0}.panel{display:none}.panel.active{display:block}.card{background:#fff;border:1px solid #e8e4dc;border-radius:18px;padding:25px;margin-bottom:18px;box-shadow:0 2px 9px #1a262509}.card h2{margin:0 0 8px;font-size:24px}.card h3{font-size:19px;margin:18px 0 7px}.eyebrow{font-size:12px;letter-spacing:.08em;font-weight:800;color:#287b71}.actions{display:flex;flex-wrap:wrap;gap:9px;margin:14px 0}.btn{border:1px solid #d4dcd9;border-radius:10px;padding:10px 15px;background:#fff;color:#25414a;cursor:pointer;font-weight:700}.btn.primary{background:#276e65;color:white;border-color:#276e65}.btn:hover{filter:brightness(.96)}.prompt{white-space:pre-wrap;overflow-wrap:anywhere;background:#f4f7f5;border:1px solid #dfeae5;border-radius:12px;padding:19px;font-size:14px;max-height:440px;overflow:auto}.callout{background:#f1f7f4;border-left:4px solid #4b9b87;padding:14px 18px;border-radius:9px;margin:14px 0}.warning{background:#fff7e9;border-left-color:#c38b38}.checkline{display:flex;align-items:center;gap:9px;padding:8px 0;border-bottom:1px solid #eee}.checkline input{width:19px;height:19px;accent-color:#276e65}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.mini{border:1px solid #e2e8e4;border-radius:12px;padding:15px;background:#fcfdfc}.mini strong{display:block;color:#245f59}.note{background:#fff8e9;border:1px solid #eed9a9;padding:17px;border-radius:12px;margin-top:18px}.stepnum{display:inline-block;background:#e5f1ed;border-radius:20px;padding:3px 10px;color:#1d655d;font-size:12px;font-weight:800}.footer{margin-top:22px;color:#7a8588;font-size:12px}.choice{width:100%;padding:10px;background:#fff;border:1px solid #dbe4e0;border-radius:10px}.field{margin:12px 0}.field label{display:block;font-weight:750;margin-bottom:5px}.field textarea{width:100%;border:1px solid #dbe4e0;border-radius:10px;padding:10px;min-height:60px}.hidden{display:none!important}@media(max-width:800px){.layout{grid-template-columns:1fr}.side{position:static;display:flex;overflow:auto;gap:5px}.navbtn{min-width:145px;font-size:13px}.wrap{padding:12px}.hero{padding:22px}.card{padding:18px}.grid{grid-template-columns:1fr}.top{padding:10px 15px}}@media print{.top,.side,.actions{display:none!important}.layout{display:block}.panel{display:block!important;break-before:page}.prompt{max-height:none}.card{box-shadow:none}}
+body{word-break:keep-all;overflow-wrap:break-word}.prompt{word-break:normal}
+.toplinks{display:flex;gap:8px;flex-wrap:wrap}.toplinks a{text-decoration:none}
+.navgroup{font-size:11px;font-weight:800;letter-spacing:.08em;color:#8a9599;margin:12px 12px 4px}
+.navbtn.done::after{content:" ✓";color:#276e65;font-weight:800}
+.part{margin-top:20px;padding-top:4px}.part h3{display:flex;align-items:center;gap:8px}
+.part h3 .n{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:#276e65;color:#fff;font-size:13px}
+.shot{max-width:100%;border:1px solid #e2e8e4;border-radius:12px;margin-top:8px}
+.shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:10px}
+.shots figure{margin:0}.shots figcaption{font-size:13px;color:#68757c;margin-top:6px;line-height:1.5}
+.choicebox{border:2px solid #dfeae5;border-radius:14px;padding:16px 18px;margin-top:14px}
+.choicebox h4{margin:0 0 6px;font-size:17px;color:#245f59}
+.tbl{width:100%;border-collapse:collapse;font-size:14px;margin-top:8px}.tbl th,.tbl td{border:1px solid #e2e8e4;padding:8px 10px;text-align:left;vertical-align:top}.tbl th{background:#f1f7f4;color:#245f59}
+details.example{margin-top:12px;border:1px dashed #cfdcd7;border-radius:12px;padding:10px 14px;background:#fcfdfc}
+details.example summary{cursor:pointer;font-weight:750;color:#276e65}
+.mytry textarea{min-height:90px}
+.btn.link{background:#fff8e9;border-color:#eed9a9;color:#7a5410}
+@media(max-width:800px){.shots{grid-template-columns:1fr}.navgroup{display:none}}
+
+.solo{max-width:900px;margin:0 auto;padding:24px 16px 60px}.solo .card{margin:18px 0}
+.inote{background:#fff3e0;border:2px dashed #e0a24a;border-radius:12px;padding:14px 18px;margin:12px 0}.inote b{color:#9a5b00}
+ol.steps{line-height:1.9;padding-left:1.3em}
+</style><style>
+.addbox{margin:8px 0 4px}.addbox label{display:block;font-size:13px;font-weight:700;color:#245f59;margin-bottom:4px}
+.addbox textarea,.imgbbbox textarea{width:100%;box-sizing:border-box;border:1px dashed #9cc3b8;border-radius:10px;padding:8px 12px;font:inherit;font-size:14px;min-height:42px;background:#fbfdfc;resize:vertical}
+.imgbbbox{background:#eef6f3;border:1px solid #cfe3dc;border-radius:12px;padding:12px 14px;margin:10px 0}.imgbbbox label{font-weight:700;font-size:14px;display:block;margin-bottom:6px}
+.imgbbbox textarea{border-style:solid;min-height:70px;font-family:ui-monospace,Menlo,monospace;font-size:13px}
+.imgbb-ok{color:#1f7a55!important;font-weight:700}.imgbb-bad{color:#b4472f!important;font-weight:700}
+</style></head>
+<body><header class="top"><div class="brand">AI 바이브코딩 | 자기만의 작품 만들기 (강사용)</div></header>
+<main class="solo">
+<div class="hero"><div style="font-size:13px;opacity:.8">VIBE CODING WORKSHOP LESSON 05 MY PROJECT INSTRUCTOR</div><h1>자기만의 작품 만들기</h1><p>내 불편 하나 → 기획 받기 → 만들고 고치기 → 내 주소 → 1분 발표</p></div>
+<div class="callout">5주 동안 배운 방법을 전부 써요. <b>메타 프롬프트</b>(코치에게 기획 받기), <b>역 프롬프트</b>(마음에 드는 앱에서 거꾸로 받기), <b>결과 알리기와 오류 프롬프트</b>(고치기).</div>
+<div class="card"><div class="eyebrow">STEP 1</div><h2>무엇을 만들지 고르기</h2>
+<div class="inote"><b>🎓 강사 메모</b><br>수업 흐름 예시: 기획 15분 → 만들기 40분 → 내 주소 10분 → 발표 준비와 발표 20분. 아이디어가 안 떠오르는 분은 오늘 만든 회식 메뉴 투표를 "우리 부서 ○○ 투표"로 바꾸는 것부터 권하세요. 기능 욕심이 크면 "3개 이하"를 다시 짚어 주세요.</div>
+<p>내 업무나 생활에서 <b>반복되는 불편 하나</b>를 골라요. 크게 잡지 말고 "이것만 되면 편하겠다" 하나면 충분해요.</p>
+<div class="grid"><div class="mini"><strong>나 혼자 쓰는 도구 (Canvas)</strong><ul style="margin:6px 0 0 18px;padding:0;line-height:1.8"><li>출장비, 교통비 정산 계산기</li><li>연차, 근무일 계산기</li><li>행사 준비물 체크리스트</li><li>자주 쓰는 안내 문구 모음과 복사 버튼</li><li>우리 팀 점심 메뉴 룰렛</li><li>회의 발언 순서 뽑기</li></ul></div><div class="mini"><strong>여럿이 같이 기록 (시트 + Apps Script)</strong><ul style="margin:6px 0 0 18px;padding:0;line-height:1.8"><li>행사 참석 신청과 명단 정리</li><li>비품 대여와 반납 기록</li><li>회의실 예약 기록</li><li>교육 출석 체크</li><li>민원이나 요청 접수 기록</li><li>봉사 활동 시간 기록</li></ul></div></div>
+<div class="callout"><b>고르는 기준</b>: 나 혼자 쓰면 Canvas 앱, 여러 사람이 같이 기록하면 시트 + Apps Script. 헷갈리면 다음 단계의 코치가 골라 줘요.</div>
+<div class="callout warning">실제 고객이나 동료의 이름, 전화번호 같은 개인정보는 넣지 않아요. 연습은 가짜 데이터로 해요.</div></div><div class="card"><div class="eyebrow">STEP 2</div><h2>메타 프롬프트로 기획 받기</h2>
+<p><b>코치 채팅</b>(Gemini 일반 채팅이나 다른 AI)에 보내요. [대괄호]를 내 이야기로 바꿔요. 코치가 질문 3개를 먼저 하면 답해 주세요.</p>
+<div class="actions"><button class="btn primary" onclick="copyText('q-plan')">📋 프롬프트 복사</button></div><div class="prompt" id="q-plan">너는 직장인 초보자가 혼자 만들 수 있는 작은 앱을 기획해 주는 코치야. 코드는 만들지 마.
+
+[나]
+- 하는 일: [예: 복지관 사회복지사 / 회사 총무팀 / 학원 강사]
+- 불편한 점: [예: 행사 참석자 명단을 매번 손으로 세고 정리해]
+- 누가 쓸 앱인지: [나 혼자 / 우리 팀 여러 명]
+
+[해 줄 것]
+1. 먼저 나한테 질문 3개만 해 줘. 답을 들은 다음에 2번부터 해 줘
+2. 기능은 꼭 필요한 것 3개 이하로 줄여 줘
+3. 만드는 방법을 하나 추천해 줘
+   - 나 혼자 쓰는 도구, 계산기, 체크리스트, 안내 페이지면: Gemini Canvas 앱 (나중에 깃허브로 내 주소)
+   - 여러 사람이 같이 기록하는 거면: 구글 시트 + Apps Script 웹앱
+4. 그 방법으로 제작 프롬프트를 단계별로 3개 이내로 써 줘
+   - 형식: 할 일(번호) / 지켜야 할 것 / 코드 받는 방식
+   - 단계마다 &#x27;직접 눌러 확인할 것&#x27; 2개씩
+5. 개인정보가 들어가면 어떻게 조심할지 한 줄로
+
+반말로 쉽게 설명해 줘.</div><div class="addbox"><label>➕ 내 상황에 맞게 더 넣을 말 (선택, 적으면 위 프롬프트 끝에 붙어요)</label><textarea data-for="q-plan" placeholder="예: 버튼은 진한 초록색으로 / 지금 이런 문제가 있어요: ..."></textarea></div>
+<div class="callout">받은 제작 프롬프트를 바로 쓰지 말고 한 번 읽어 봐요. <b>칸 이름과 값이 내 것과 맞나</b>, <b>계산 규칙이 분명한가</b>, <b>한 번에 기능 하나인가</b>.</div></div><div class="card"><div class="eyebrow">STEP 3</div><h2>역 프롬프트로 받아 오기 (선택)</h2>
+<div class="inote"><b>🎓 강사 메모</b><br>역 프롬프트는 "마음에 드는 앱을 보고 거꾸로 프롬프트를 받는" 방법이에요. 오늘 만든 회식 메뉴 투표 HTML(Apps Script의 Index.html 내용)이나 1~4차시 모임 앱 파일을 첨부하면 돼요.</div>
+<p>기획이 막막하면, 지금까지 만든 앱 중 마음에 드는 것을 첨부하고 <b>거꾸로</b> 프롬프트를 받아요. 그다음 주제만 내 것으로 바꿔요.</p>
+<div class="actions"><button class="btn primary" onclick="copyText('q-reverse')">📋 프롬프트 복사</button></div><div class="prompt" id="q-reverse">첨부한 HTML은 내가 만든 앱이야. (또는: 아래 화면 설명은 내가 마음에 든 앱이야)
+
+1. 이 앱을 처음부터 다시 만들려면 어떤 프롬프트를 썼어야 했을지, 단계별로 3개 이내로 써 줘
+   형식: 할 일(번호) / 지켜야 할 것 / 코드 받는 방식
+2. 그 프롬프트에서 주제만 바꿀 수 있게, 바꿔야 할 부분을 [대괄호]로 표시해 줘
+3. 그다음 내 주제 &#x27;[내 주제, 예: 우리 부서 회식 날짜 투표]&#x27;로 바꾼 버전을 다시 써 줘
+
+코드는 만들지 말고 프롬프트만 줘.</div><div class="addbox"><label>➕ 내 상황에 맞게 더 넣을 말 (선택, 적으면 위 프롬프트 끝에 붙어요)</label><textarea data-for="q-reverse" placeholder="예: 버튼은 진한 초록색으로 / 지금 이런 문제가 있어요: ..."></textarea></div></div><div class="card"><div class="eyebrow">STEP 4</div><h2>만들고 고치기</h2>
+<p>받은 제작 프롬프트를 <b>제작 채팅</b>에 하나씩 보내요.</p>
+<div class="grid"><div class="mini"><strong>Canvas 앱</strong>Gemini 새 채팅에서 Canvas 켜기. 단계마다 내보내기로 HTML 저장</div>
+<div class="mini"><strong>시트 + Apps Script</strong>Gemini 일반 채팅. Code.gs는 맨 아래에 붙이기, Index.html은 통째로, 고친 뒤 새 버전 배포</div></div>
+<h3>결과 알리기 (코치 채팅에)</h3><div class="actions"><button class="btn primary" onclick="copyText('q-report')">📋 프롬프트 복사</button></div><div class="prompt" id="q-report">[ ]단계 실행 결과
+된 것:
+안 된 것이나 이상한 점:
+화면에 뜬 오류 문장(있으면 그대로):
+다음 단계 프롬프트를 주거나, 고칠 프롬프트를 짧게 줘.</div><div class="addbox"><label>➕ 내 상황에 맞게 더 넣을 말 (선택, 적으면 위 프롬프트 끝에 붙어요)</label><textarea data-for="q-report" placeholder="예: 버튼은 진한 초록색으로 / 지금 이런 문제가 있어요: ..."></textarea></div>
+<h3>오류가 나면 (제작 채팅에)</h3><div class="actions"><button class="btn primary" onclick="copyText('q-fix')">📋 프롬프트 복사</button></div><div class="prompt" id="q-fix">오류가 있어.
+어디에서: [화면이나 버튼 이름]
+증상: [무엇을 했더니 어떻게 됐는지, 오류 문장 그대로]
+원래 기대한 동작: [어떻게 되어야 하는지]
+
+원인을 먼저 한두 줄로 설명하고, 관련된 부분만 고쳐 줘. 다른 기능과 디자인은 그대로 두고, 기존 코드를 생략하지 마.</div><div class="addbox"><label>➕ 내 상황에 맞게 더 넣을 말 (선택, 적으면 위 프롬프트 끝에 붙어요)</label><textarea data-for="q-fix" placeholder="예: 버튼은 진한 초록색으로 / 지금 이런 문제가 있어요: ..."></textarea></div>
+<div class="callout">AI가 "완료"라고 해도 <b>직접 눌러 보기 전까지는 완료가 아니에요.</b> 막히면 새 채팅에 파일을 올리고 분석부터 받아요.</div></div><div class="card"><div class="eyebrow">STEP 5</div><h2>내 주소 만들기</h2>
+<div class="inote"><b>🎓 강사 메모</b><br>깃허브 가입은 이메일 인증까지 시간이 걸릴 수 있어요. 미리 숙제로 내 주셨다면 바로 진행. 처음 Pages를 켜면 주소가 열리기까지 몇 분 걸릴 수 있어요. 시트 앱은 이미 웹앱 주소가 있으니 이 단계를 건너뜁니다.</div>
+<h3>A. 시트 + Apps Script로 만들었다면</h3><p>배포할 때 받은 <b>웹앱 주소</b>가 내 주소예요. 실제로 쓸 거라면 액세스를 "Google 계정이 있는 모든 사용자" 이상으로 바꿔요.</p>
+<h3>B. Canvas 앱이라면: 깃허브 Pages</h3>
+<div class="callout warning">Canvas에서만 되는 기능은 깃허브에서 안 돼요. <b>실시간 저장</b>(여럿이 같이 쓰는 저장소)과 <b>앱 안의 AI 기능</b>이요. 혼자 쓰는 도구라면 문제없어요. 먼저 아래 프롬프트로 확인해요.</div>
+<div class="actions"><button class="btn primary" onclick="copyText('q-github')">📋 프롬프트 복사</button></div><div class="prompt" id="q-github">내가 만든 Canvas 앱 HTML을 깃허브 Pages에 올려서 내 주소를 만들려고 해.
+첨부한 HTML이 깃허브에서도 그대로 돌아가는지 먼저 확인해 줘.
+- Canvas에서만 되는 기능(실시간 저장 __firebase_config, Gemini API 호출)이 있는지
+- 있으면 그 기능만 빼거나, 이 브라우저에만 저장(localStorage)하는 방식으로 바꾼 전체 코드를 줘
+- 개인정보나 비밀번호, 키가 코드에 들어 있는지
+코드를 바꾸면 생략 없이 전체를 줘.</div><div class="addbox"><label>➕ 내 상황에 맞게 더 넣을 말 (선택, 적으면 위 프롬프트 끝에 붙어요)</label><textarea data-for="q-github" placeholder="예: 버튼은 진한 초록색으로 / 지금 이런 문제가 있어요: ..."></textarea></div>
+<ol class="steps">
+<li><b>github.com</b>에 가입하고 로그인해요</li>
+<li>오른쪽 위 <b>+ &gt; New repository</b>. 이름은 영어로(예: my-app), <b>Public</b> 선택, Create</li>
+<li>Canvas에서 내보낸 HTML 파일 이름을 <b>index.html</b>로 바꿔요</li>
+<li>저장소 화면에서 <b>Add file &gt; Upload files</b>로 index.html을 올리고 <b>Commit changes</b></li>
+<li><b>Settings &gt; Pages</b>에서 Source를 <b>Deploy from a branch</b>, Branch를 <b>main</b>, 폴더 <b>/(root)</b>로 하고 Save</li>
+<li>몇 분 뒤 <b>https://내아이디.github.io/my-app/</b> 주소가 열려요</li></ol>
+<div class="callout">고친 파일은 같은 이름(index.html)으로 다시 올리면 돼요. 주소는 그대로예요.</div></div><div class="card"><div class="eyebrow">STEP 6</div><h2>1분 발표</h2>
+<div class="inote"><b>🎓 강사 메모</b><br>발표는 시연 중심으로. 주소를 단톡방이나 패들렛에 모아 두면 서로 눌러 볼 수 있어요. 막혔던 곳과 해결 방법을 꼭 말하게 하면 다른 수강생에게도 도움이 돼요.</div>
+<p>이 순서로 말해요. <b>누구의 어떤 불편</b> → <b>만든 것</b> → <b>시연</b> → <b>막혔던 곳과 해결</b> → <b>다음에 더할 것</b></p>
+<div class="actions"><button class="btn primary" onclick="copyText('q-intro')">📋 프롬프트 복사</button></div><div class="prompt" id="q-intro">내가 만든 앱을 1분 발표로 소개하려고 해. 아래 내용으로 발표 문장 5줄을 써 줘. 쉬운 말로, 한 줄에 한 문장.
+- 누구의 어떤 불편: [ ]
+- 만든 것: [ ]
+- 가장 자랑하고 싶은 기능: [ ]
+- 만들다 막혔던 곳과 해결한 방법: [ ]
+- 다음에 더하고 싶은 것: [ ]</div><div class="addbox"><label>➕ 내 상황에 맞게 더 넣을 말 (선택, 적으면 위 프롬프트 끝에 붙어요)</label><textarea data-for="q-intro" placeholder="예: 버튼은 진한 초록색으로 / 지금 이런 문제가 있어요: ..."></textarea></div>
+<h3>마무리 점검</h3>
+<label class="checkline"><input type="checkbox" data-check="f-0" onchange="mark(this)"> 내 불편 하나를 골랐다</label><label class="checkline"><input type="checkbox" data-check="f-1" onchange="mark(this)"> 코치에게 기획과 제작 프롬프트를 받았다</label><label class="checkline"><input type="checkbox" data-check="f-2" onchange="mark(this)"> 제작 채팅에서 만들고 직접 눌러 확인했다</label><label class="checkline"><input type="checkbox" data-check="f-3" onchange="mark(this)"> 내 주소(깃허브 또는 웹앱)를 만들었다</label><label class="checkline"><input type="checkbox" data-check="f-4" onchange="mark(this)"> 1분 발표를 했다</label></div>
+<div class="footer">학습용 HTML 교안 | 체크 상태는 현재 브라우저에만 저장됩니다.</div></main>
+<div id="toast" style="display:none;position:fixed;bottom:22px;right:22px;background:#253f46;color:white;padding:12px 20px;border-radius:10px;z-index:20"></div>
+<script>
+const KEY='project5-i-';
+function store(k,v){try{localStorage.setItem(KEY+k,v)}catch(e){}}
+function load(k){try{return localStorage.getItem(KEY+k)}catch(e){return null}}
+function toast(t){const x=document.getElementById('toast');x.textContent=t;x.style.display='block';clearTimeout(window.__t);window.__t=setTimeout(()=>x.style.display='none',1600)}
+function copyRaw(t,msg){if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(()=>toast(msg)).catch(()=>fallback(t,msg))}else fallback(t,msg)}
+function fallback(t,msg){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy');toast(msg)}catch(e){toast('복사하지 못했어요. 직접 선택해 복사하세요')}a.remove()}
+function copyText(id){copyRaw(document.getElementById(id).textContent,'프롬프트를 복사했어요')}
+function copyField(k){const t=document.querySelector('[data-save="'+k+'"]').value.trim();if(!t){toast('먼저 프롬프트를 써 보세요');return}copyRaw(t,'내가 쓴 프롬프트를 복사했어요')}
+function show(id){document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('active',p.id==='p-'+id));document.querySelectorAll('.navbtn[data-go]').forEach(b=>b.classList.toggle('active',b.dataset.go===id));window.scrollTo({top:0,behavior:'smooth'});try{history.replaceState(null,'','#'+id)}catch(e){}}
+function mark(el){store(el.dataset.check,el.checked?'1':'0');update()}
+function update(){const f=[...document.querySelectorAll('[data-check^="f-"]')];const p=document.getElementById('progress');if(p)p.textContent=f.filter(x=>x.checked).length+' / '+f.length+' 완료';
+ document.querySelectorAll('.navbtn[data-go]').forEach(b=>{const boxes=[...document.querySelectorAll('[data-check^="'+b.dataset.go+'-"]')];b.classList.toggle('done',boxes.length>0&&boxes.every(x=>x.checked))})}
+document.addEventListener('DOMContentLoaded',()=>{document.querySelectorAll('[data-check]').forEach(x=>x.checked=load(x.dataset.check)==='1');
+ document.querySelectorAll('[data-save]').forEach(t=>{t.value=load(t.dataset.save)||'';t.addEventListener('input',()=>store(t.dataset.save,t.value))});
+ update();const h=(location.hash||'').slice(1);show(document.getElementById('p-'+h)?h:'intro')});
+</script><script>
+(function(){
+ const K='addx-'+location.pathname.split('/').pop()+'-';
+ function ld(k){try{return localStorage.getItem(K+k)||''}catch(e){return ''}}
+ function sv(k,v){try{localStorage.setItem(K+k,v)}catch(e){}}
+ window.renderPrompt=function(id){const box=document.getElementById(id);if(!box)return;const ta=document.querySelector('textarea[data-for="'+id+'"]');
+  const extra=ta?ta.value.trim():'';let t=box.dataset.base;
+  if(extra){t+='\n\n추가로 반영해 주세요\n'+extra.split('\n').filter(x=>x.trim()).map(x=>x.trim().replace(/^[-•]\s*/,'')).map(x=>'- '+x).join('\n')}
+  box.textContent=t};
+ window.imgbbFill=function(){const raw=(document.getElementById('imgbbPaste')||{}).value||'';const msg=document.getElementById('imgbbMsg');const box=document.getElementById('q-p-s3a');if(!box)return;
+  let url='';const m1=raw.match(/https?:\/\/i\.ibb\.co\/[^\s"'<>]+/);const m2=raw.match(/<img[^>]+src=["']([^"']+)["']/i);
+  if(m1)url=m1[0];else if(m2&&/^https?:/.test(m2[1])&&!/\/\/ibb\.co\//.test(m2[1]))url=m2[1];
+  const line=url?'사진 주소: '+url:'사진 주소: (위 칸에 imgbb 코드를 붙여넣으면 여기에 자동으로 들어가요)';
+  box.dataset.base=box.dataset.base0.replace(/사진 주소: .*/,line);renderPrompt('q-p-s3a');sv('imgbb',raw);
+  if(!raw.trim()){msg.className='muted';msg.textContent='붙여넣으면 아래 프롬프트에 사진 주소가 자동으로 들어가요.'}
+  else if(url){msg.className='imgbb-ok';msg.textContent='✓ 사진 주소를 찾았어요. 아래 프롬프트를 복사하세요.'}
+  else if(/ibb\.co\//.test(raw)){msg.className='imgbb-bad';msg.textContent='뷰어 링크만 들어 있어요. imgbb 퍼가기에서 "HTML 원본 이미지 링크"를 다시 복사해 주세요.'}
+  else{msg.className='imgbb-bad';msg.textContent='사진 주소를 찾지 못했어요. imgbb 퍼가기에서 나온 코드를 통째로 붙여넣어 주세요.'}};
+ document.addEventListener('DOMContentLoaded',function(){
+  document.querySelectorAll('.prompt[id^="q-"]').forEach(b=>{b.dataset.base0=b.textContent;b.dataset.base=b.textContent});
+  document.querySelectorAll('textarea[data-for]').forEach(ta=>{ta.value=ld(ta.dataset.for);ta.addEventListener('input',()=>{sv(ta.dataset.for,ta.value);renderPrompt(ta.dataset.for)});renderPrompt(ta.dataset.for)});
+  const ip=document.getElementById('imgbbPaste');if(ip){ip.value=ld('imgbb');imgbbFill()}
+ });
+})();
+</script></body></html>
